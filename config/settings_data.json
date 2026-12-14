@@ -10,6 +10,7 @@
 {
   "current": {
     "purchase_code": "",
+    "site_lock_enabled": true,
     "favicon": "shopify://shop_images/logo_r-01.png",
     "logo_image_desktop": "shopify://shop_images/logo_r-01.png",
     "logo_image_mobile": "shopify://shop_images/logo_r-01.png",
